@@ -244,4 +244,4 @@ dark themes, and no motion for people who turn on *reduce motion*.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Sample data is randomly generated; no real student data is included.
+© 2026 Gurjashan Singh Khaira. All rights reserved. The code is published for viewing; please ask before reusing it. Sample data is randomly generated; no real student data is included.
