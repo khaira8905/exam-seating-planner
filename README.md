@@ -145,7 +145,7 @@ valid seats are kept, displaced students take a free seat with no same-paper
 neighbour, and if needed one room is re-solved with HiGHS where keeping a seat's
 paper is rewarded. Example from the 1,200-student sample: taking away a
 47-student room moved exactly those 47 students; the other 1,153 stayed put.
-The page lists every move and highlights it in the seat grid.
+Every move is listed on the page and highlighted in the seat grid.
 
 ## Benchmarks (real measurements)
 
