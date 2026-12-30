@@ -1,9 +1,9 @@
 # SeatWise — Exam Seating Planner
 
 **Clash-free exam seating plans in seconds — generated entirely in your browser.**
-Upload students and rooms, pick how strict the seating must be, and SeatWise
-builds a plan where no two students writing the same paper sit together, with
-seating charts, door lists, attendance sheets and a master list ready to print.
+Upload your student and room lists, choose how strict the seating must be, and
+SeatWise builds a plan where no two students writing the same paper sit together.
+Seating charts, door lists, attendance sheets and a master list are ready to print.
 
 **Live demo: [exam-seating-planner-sand.vercel.app](https://exam-seating-planner-sand.vercel.app)** — click **“Try with sample data”** to see 1,200 students seated in about two seconds.
 
