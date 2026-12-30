@@ -40,7 +40,7 @@ and any last-minute change (a locked room, an added student) means redoing it by
 3. **Generate** — a clash-free plan in a few seconds, or a plain-English explanation of why it's impossible and how to fix it:
    *“CS301 has 60 students, but in Very strict mode … at most 24 CS301 seats across all 2 rooms. Add rooms with about 143 more seats …”*
 4. **Review** each room as an interactive seat grid: hover or tab to a seat to see the student and highlight the neighbours the rule protects.
-5. **Download** print-ready PDFs and Excel files — or everything as one ZIP.
+5. **Download** print-ready PDFs and Excel files one by one, or get everything in a single ZIP.
 6. **Re-plan** after a last-minute change, moving as few students as possible.
 7. **Both sessions in one go** — add a *Session* column (Morning/Evening) to the students file and SeatWise plans
    the morning and evening sessions together in the same rooms, with a tab for each session and a list of students
