@@ -203,7 +203,7 @@ and 930 in the evening, 30 of whom write in both — use it with `engineering-ro
 
 ## Deploy on Vercel
 
-It is a static Vite site — no configuration file is needed.
+It is a static Vite site. The security headers are already set in `vercel.json`, so there is nothing else to configure.
 
 1. Go to [vercel.com](https://vercel.com) → **Sign Up / Log In** → **Continue with GitHub**.
 2. **Add New… → Project** → find **exam-seating-planner** → **Import**
