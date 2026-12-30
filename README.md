@@ -239,7 +239,7 @@ dark themes, and no motion for people who turn on *reduce motion*.
   across days.
 - **Times depend on the computer.** HiGHS stops after 1 s per room and keeps its best plan, so on a slow
   laptop a big room may keep the pattern layout instead (still clash-free).
-- **Browser storage is per device.** Autosave lives only in that browser; use *Save plan file* to move a plan.
+- **Browser storage is per device.** Autosave stays in the browser you used; to open a plan on another computer, use *Save plan file*.
 
 ## License
 
