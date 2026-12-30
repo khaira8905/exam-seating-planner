@@ -83,7 +83,7 @@ blocks any attempt to send data to another website.
 ## How it works
 
 The plan is built in three stages. The code is plain TypeScript in
-[`src/lib/engine`](src/lib/engine) and runs in a Web Worker, so the page never freezes.
+[`src/lib/engine`](src/lib/engine) and runs in a Web Worker, so the page stays responsive while a plan is being built.
 
 ### Stage 1 — room allocation (greedy)
 
