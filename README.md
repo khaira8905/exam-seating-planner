@@ -18,10 +18,9 @@ Seating charts, door lists, attendance sheets and a master list are ready to pri
 In most Indian colleges the exam cell builds seating plans by hand in Excel.
 Hundreds or thousands of students from different courses write in the same
 session, and students writing the **same paper must not sit next to each other**.
-On top of the plan, the cell needs a seating chart for every room, lists for
-every door, attendance sheets and a master list for the notice board. It takes
-days — and every last-minute change (a room is locked, a student is added)
-means redoing it by hand.
+The cell also needs a seating chart for every room, a list for every door,
+attendance sheets and a master list for the notice board. All of this takes days,
+and any last-minute change (a locked room, an added student) means redoing it by hand.
 
 ## What SeatWise does
 
