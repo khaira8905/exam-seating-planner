@@ -64,7 +64,7 @@ and any last-minute change (a locked room, an added student) means redoing it by
 6. **Invigilator duty list** — paste invigilator names; SeatWise assigns them to rooms (1 per 40 students by default) with signature boxes
 
 **Print this room:** one click in any room's seating chart gives a single PDF with that room's chart, door list and
-attendance sheet — handy when one room changes at the last minute.
+attendance sheet, so a last-minute change to one room doesn't mean reprinting the rest.
 
 ## Privacy: your data never leaves your computer
 
